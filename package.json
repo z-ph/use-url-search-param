@@ -1,0 +1,44 @@
+{
+  "name": "@zphhpzzph/use-url-search-param",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Vue 3 hooks for synchronizing URL search parameters with reactive state",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "vue",
+    "vue-router",
+    "url",
+    "search-params",
+    "hooks",
+    "composition-api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "vue": "^3.0.0",
+    "vue-router": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "typescript": "^5.8.0",
+    "vite": "^7.1.2",
+    "vue": "^3.5.18",
+    "vue-router": "^4.5.1"
+  }
+}
